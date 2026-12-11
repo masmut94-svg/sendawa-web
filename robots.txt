@@ -28,4 +28,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://sendawa-web.vercel.app/sitemap.xml
+Sitemap: https://sendawasurfclub.com/sitemap.xml
