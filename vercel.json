@@ -1,0 +1,87 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/home",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/home/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/index",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/inicio",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/inicio/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/reservar",
+      "destination": "https://wa.me/5492235308082?text=Hola%20SendaWa%21%20Quiero%20reservar%20una%20clase%20de%20surf.%20Somos%20__%20y%20queremos%20ir%20el%20d%C3%ADa%20__.",
+      "permanent": false
+    },
+    {
+      "source": "/reservar/",
+      "destination": "https://wa.me/5492235308082?text=Hola%20SendaWa%21%20Quiero%20reservar%20una%20clase%20de%20surf.%20Somos%20__%20y%20queremos%20ir%20el%20d%C3%ADa%20__.",
+      "permanent": false
+    },
+    {
+      "source": "/whatsapp",
+      "destination": "https://wa.me/5492235308082?text=Hola%20SendaWa%21%20Quiero%20reservar%20una%20clase%20de%20surf.%20Somos%20__%20y%20queremos%20ir%20el%20d%C3%ADa%20__.",
+      "permanent": false
+    },
+    {
+      "source": "/whatsapp/",
+      "destination": "https://wa.me/5492235308082?text=Hola%20SendaWa%21%20Quiero%20reservar%20una%20clase%20de%20surf.%20Somos%20__%20y%20queremos%20ir%20el%20d%C3%ADa%20__.",
+      "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains; preload"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), interest-cohort=()"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ]
+}

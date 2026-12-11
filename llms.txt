@@ -1,0 +1,16 @@
+# SendaWa Surf Club
+> Escuela de surf en Chapadmalal, Mar del Plata (Argentina), frente al mar. Clases para chicos y grandes con equipo incluido.
+
+## Key facts
+- Qué: clases de surf grupales e individuales, alquiler de tabla, traje, bodyboard y SUP.
+- Dónde: dentro de El Calamar Loco, Chapadmalal, Mar del Plata, Buenos Aires, Argentina.
+- Precio: clase grupal $50.000 ARS, clase individual $80.000 ARS. Alquiler desde $20.000 ARS la hora.
+- Incluye: tabla, traje de neoprene, profesor, vestuarios, grupos reducidos.
+- La clase: 10 min de charla técnica, 10 min de entrada en calor y 45 min en el agua.
+- Cuándo: todos los días, según el mar. Cupos limitados por día.
+- Quién: la dirige Brian Masmut, surfista profesional.
+- Cómo reservar: WhatsApp https://wa.me/5492235308082?text=Hola%20SendaWa%21%20Quiero%20reservar%20una%20clase%20de%20surf.%20Somos%20__%20y%20queremos%20ir%20el%20d%C3%ADa%20__.
+- Instagram: https://www.instagram.com/sendawasurfclub/
+
+## Páginas
+- [Inicio](https://sendawa-web.vercel.app/)
