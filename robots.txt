@@ -28,4 +28,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://sendawasurfclub.com/sitemap.xml
+Sitemap: https://www.sendawasurfclub.com/sitemap.xml
