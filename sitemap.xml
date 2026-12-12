@@ -1,2 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://www.sendawasurfclub.com/</loc><lastmod>2026-12-12</lastmod></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url><loc>https://www.sendawasurfclub.com/</loc><lastmod>2026-12-12</lastmod><image:image><image:loc>https://www.sendawasurfclub.com/assets/img/c/hero-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.sendawasurfclub.com/precios</loc><lastmod>2026-12-12</lastmod><image:image><image:loc>https://www.sendawasurfclub.com/assets/img/c/camino-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.sendawasurfclub.com/surf-para-principiantes</loc><lastmod>2026-12-12</lastmod><image:image><image:loc>https://www.sendawasurfclub.com/assets/img/c/remar-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.sendawasurfclub.com/alquiler-de-tablas</loc><lastmod>2026-12-12</lastmod><image:image><image:loc>https://www.sendawasurfclub.com/assets/img/c/rack-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.sendawasurfclub.com/como-llegar</loc><lastmod>2026-12-12</lastmod><image:image><image:loc>https://www.sendawasurfclub.com/assets/img/c/acantilado-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.sendawasurfclub.com/guias/temperatura-del-agua-mar-del-plata</loc><lastmod>2026-12-12</lastmod><image:image><image:loc>https://www.sendawasurfclub.com/assets/img/c/agua-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.sendawasurfclub.com/guias/surf-en-invierno-mar-del-plata</loc><lastmod>2026-12-12</lastmod><image:image><image:loc>https://www.sendawasurfclub.com/assets/img/c/pro-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.sendawasurfclub.com/guias/seguridad-en-el-mar-surf</loc><lastmod>2026-12-12</lastmod><image:image><image:loc>https://www.sendawasurfclub.com/assets/img/c/charla-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.sendawasurfclub.com/guias</loc><lastmod>2026-12-12</lastmod><image:image><image:loc>https://www.sendawasurfclub.com/assets/img/c/ola-1600.webp</image:loc></image:image></url>
+</urlset>

@@ -46,6 +46,91 @@
       "source": "/whatsapp/",
       "destination": "https://wa.me/5492235308082?text=Hola%20SendaWa%21%20Quiero%20reservar%20una%20clase%20de%20surf.%20Somos%20__%20y%20queremos%20ir%20el%20d%C3%ADa%20__.",
       "permanent": false
+    },
+    {
+      "source": "/tarifas",
+      "destination": "/precios",
+      "permanent": true
+    },
+    {
+      "source": "/tarifas/",
+      "destination": "/precios",
+      "permanent": true
+    },
+    {
+      "source": "/clases",
+      "destination": "/surf-para-principiantes",
+      "permanent": true
+    },
+    {
+      "source": "/clases/",
+      "destination": "/surf-para-principiantes",
+      "permanent": true
+    },
+    {
+      "source": "/clases-de-surf",
+      "destination": "/surf-para-principiantes",
+      "permanent": true
+    },
+    {
+      "source": "/clases-de-surf/",
+      "destination": "/surf-para-principiantes",
+      "permanent": true
+    },
+    {
+      "source": "/principiantes",
+      "destination": "/surf-para-principiantes",
+      "permanent": true
+    },
+    {
+      "source": "/principiantes/",
+      "destination": "/surf-para-principiantes",
+      "permanent": true
+    },
+    {
+      "source": "/alquiler",
+      "destination": "/alquiler-de-tablas",
+      "permanent": true
+    },
+    {
+      "source": "/alquiler/",
+      "destination": "/alquiler-de-tablas",
+      "permanent": true
+    },
+    {
+      "source": "/ubicacion",
+      "destination": "/como-llegar",
+      "permanent": true
+    },
+    {
+      "source": "/ubicacion/",
+      "destination": "/como-llegar",
+      "permanent": true
+    },
+    {
+      "source": "/donde",
+      "destination": "/como-llegar",
+      "permanent": true
+    },
+    {
+      "source": "/donde/",
+      "destination": "/como-llegar",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/guias",
+      "permanent": true
+    },
+    {
+      "source": "/blog/",
+      "destination": "/guias",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
     }
   ],
   "headers": [
@@ -80,6 +165,37 @@
         {
           "key": "Cache-Control",
           "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(llms|llms-full|robots)\\.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600"
+        }
+      ]
+    },
+    {
+      "source": "/sitemap.xml",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/xml; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/404",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
         }
       ]
     }
