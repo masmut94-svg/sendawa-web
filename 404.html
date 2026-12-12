@@ -113,11 +113,11 @@ p{margin:0}
 @media (max-width:899px){.vctl{top:5.2rem;bottom:auto}}
 
 /* marquee sutil */
-.mq{border-bottom:1px solid var(--line);overflow:hidden;padding-block:1.05rem;font:400 clamp(1.05rem,.9rem + .6vw,1.45rem)/1 var(--f-d);white-space:nowrap}
+.mq{background:var(--ink);color:var(--cream);overflow:hidden;padding-block:1.05rem;font:400 clamp(1.05rem,.9rem + .6vw,1.45rem)/1 var(--f-d);white-space:nowrap}
 .mq .t{display:inline-flex;width:max-content;animation:mq 46s linear infinite}
 .mq:hover .t{animation-play-state:paused}
 .mq span{display:inline-flex;align-items:center;gap:2.2rem;padding-right:2.2rem}
-.mq i{width:5px;height:5px;border-radius:50%;background:var(--ink);display:inline-block}
+.mq i{width:5px;height:5px;border-radius:50%;background:var(--cream);display:inline-block}
 @keyframes mq{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.mq .t{animation:none;flex-wrap:wrap;white-space:normal}.mq [aria-hidden]{display:none}}
 
