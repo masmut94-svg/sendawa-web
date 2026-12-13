@@ -1,10 +1,10 @@
 # SendaWa Surf Club
 > Escuela de surf en la playa de Chapadmalal, al sur de Mar del Plata (Argentina). La única de Chapadmalal con playa propia, con el surfista profesional Brian Masmut, El Calamar Loco como socio y todo a 2 cuadras. Clases para chicos y grandes, también si nunca surfeaste, con tabla, traje de neoprene y profe incluidos. Se reserva por WhatsApp.
 
-## Datos clave (actualizado el 12 de diciembre de 2026)
+## Datos clave (actualizado el 13 de diciembre de 2026)
 - Nombre: SendaWa Surf Club.
 - Qué: clases de surf grupales e individuales. Alquiler de tabla, traje de neoprene, bodyboard y SUP.
-- Dónde: playa de Chapadmalal, Mar del Plata, provincia de Buenos Aires, Argentina. Dirección: Av. Presidente Illia, B7614 General Pueyrredón. El punto exacto de la clase se pasa por WhatsApp.
+- Dónde: playa de Chapadmalal, Mar del Plata, provincia de Buenos Aires, Argentina. Dirección: Av. Presidente Illia, B7614 General Pueyrredón. Punto exacto de la escuela: -38.176718, -57.645145 (Google Maps: https://maps.app.goo.gl/i7CasbncYeNoeaiM9), a unos 90 m de El Calamar Loco.
 - Cómo llegar: a unos 20 a 25 km al sur del centro de Mar del Plata por la Ruta Provincial 11, unos 20 a 30 minutos en auto.
 - Precio de las clases: grupal $50.000 ARS por persona; individual $80.000 ARS por persona. Incluyen tabla, traje de neoprene y profe en el agua.
 - Precio del alquiler: tabla, traje o bodyboard $20.000 ARS la hora cada uno; SUP $50.000 ARS la hora.
@@ -27,7 +27,7 @@
 - ¿Quién da las clases? El equipo de Brian Masmut. Brian es surfista profesional y lleva 20 años compitiendo.
 - ¿Cuánto sale una clase? La clase grupal sale $50.000 y la individual $80.000. La tabla y el traje van incluidos.
 - ¿Cuánto dura la clase? 70 minutos. Arrancás en la arena con el profe y después entrás al agua.
-- ¿Dónde es la escuela? En la playa de Chapadmalal, al sur de Mar del Plata. Somos la única escuela de Chapadmalal con playa propia. Te pasamos la ubicación exacta por WhatsApp.
+- ¿Dónde es la escuela? En la playa de Chapadmalal, al sur de Mar del Plata. Somos la única escuela de Chapadmalal con playa propia. El punto exacto está en Google Maps, en Cómo llegar.
 - ¿Necesito auto? No. La playa, la escuela, El Calamar Loco y Casa Calamar están a 2 cuadras. Llegás, dejás el auto y hacés todo caminando.
 - ¿Alquilan equipo si ya sé surfear? Sí. Tabla, traje o bodyboard $20.000 la hora, y SUP $50.000 la hora.
 - ¿Qué tengo que llevar? Malla y toalla. La tabla y el traje de neoprene te los damos nosotros.
@@ -148,7 +148,7 @@ Precio por persona en las clases y por hora en el alquiler.
 - Alquiler: tabla de surf | $20.000 | Por hora. Si ya surfeás. |
 - Alquiler: traje de neoprene | $20.000 | Por hora. Si ya surfeás. |
 - Alquiler: bodyboard | $20.000 | Por hora. Si ya surfeás. |
-- Alquiler: SUP | $50.000 | Por hora. Si ya surfeás. | Precios en pesos argentinos (ARS). Actualizados el 12 de diciembre de 2026.
+- Alquiler: SUP | $50.000 | Por hora. Si ya surfeás. | Precios en pesos argentinos (ARS). Actualizados el 13 de diciembre de 2026.
 02 Ejemplos
 ## ¿Cuánto gastás según con quién venís?
 - Vos solo, clase individual$80.0001 persona
@@ -216,7 +216,7 @@ Para los que ya surfean y quieren meterse al agua en Chapadmalal.
 - Tabla de surf | $20.000 | Por hora |
 - Traje de neoprene | $20.000 | Por hora |
 - Bodyboard | $20.000 | Por hora |
-- SUP | $50.000 | Por hora | Precios en pesos argentinos (ARS). Actualizados el 12 de diciembre de 2026.
+- SUP | $50.000 | Por hora | Precios en pesos argentinos (ARS). Actualizados el 13 de diciembre de 2026.
 02 Calculadora
 ## Armá tu alquiler y mandalo por WhatsApp.
 Precios en pesos argentinos. Armá tu reserva acá y la mandás por WhatsApp con un toque.1. ¿Qué querés?
@@ -235,7 +235,7 @@ Respuestas rápidas
 **¿Por qué esta playa?** Es playa propia: somos la única escuela de Chapadmalal que la tiene.
 01 El mapa
 ## Todo, caminando.
-De Casa Calamar al mar son 360 metros. Unos 5 minutos a pie.
+De Casa Calamar al mar son 400 metros. Unos 5 minutos a pie.
 -
 ### Casa Calamar
 Dormís acá. Salís caminando, sin auto.
@@ -247,12 +247,12 @@ Nuestro socio. Restaurante, sunset y after.
 -
 ### SendaWa Surf Club
 Tu clase de 70 minutos, con tabla y traje.
-40 m más · punto aproximado
+90 m más
 -
 ### La playa
 Playa propia: la única escuela de Chapadmalal que la tiene.
-30 m hasta la orillaEl Calamar Loco en Google Maps →Casa Calamar en Google Maps →
-Mapa a escala con datos de © OpenStreetMap. El punto de la escuela es aproximado: el exacto te lo pasamos por WhatsApp.
+20 m hasta la orillaSendaWa en Google Maps →El Calamar Loco en Google Maps →Casa Calamar en Google Maps →
+Mapa a escala con datos de © OpenStreetMap.
 02 Un día caminando
 ## Tu día, sin tocar el auto.
 Así se arma un día entero en Chapadmalal, todo a pie.
@@ -315,7 +315,7 @@ URL: https://www.sendawasurfclub.com/como-llegar
 
 Cómo llegar
 # Cómo llegar a la escuela en Chapadmalal.
-Estamos en la playa de Chapadmalal, a unos 20 a 25 km al sur del centro de Mar del Plata por la Ruta Provincial 11. Te pasamos la ubicación exacta por WhatsApp.
+Estamos en la playa de Chapadmalal, a unos 20 a 25 km al sur del centro de Mar del Plata por la Ruta Provincial 11. La ubicación exacta está en Google Maps.
 Respuestas rápidas
 **¿Dónde queda la escuela?** En la playa de Chapadmalal, al sur de Mar del Plata: Av. Presidente Illia, B7614 General Pueyrredón.
 **¿Cuánto se tarda desde Mar del Plata?** Unos 20 a 30 minutos en auto por la Ruta Provincial 11.
@@ -338,27 +338,27 @@ Unos 20 a 25 km desde el centro, 20 a 30 minutos en auto. Av. Presidente Illia, 
 -
 ### Arroyo Las Brusquitas
 En el km 29 desde la rotonda del Faro termina el partido. Si llegaste acá, te pasaste: empieza Miramar.
-Esquema, no a escala. El punto exacto de la clase te lo pasamos por WhatsApp.
+Esquema, no a escala. El punto exacto de la escuela está en Google Maps.
 03 Paso a paso
 ## De Mar del Plata a la playa.
 ## En auto
 Desde el centro de Mar del Plata andá hacia el sur, a la rotonda del Faro, y seguí por la Ruta Provincial 11, la ruta de la costa que va a Miramar. Chapadmalal empieza al sur de la ciudad. Según el Municipio, el Complejo Turístico de Chapadmalal queda a 20 km de la rotonda del Faro.
-Calculá unos 20 a 30 minutos. Antes de salir, pedinos el punto exacto por WhatsApp y abrilo en tu GPS.
+Calculá unos 20 a 30 minutos. Antes de salir, abrí la escuela en Google Maps y seguí el GPS.
 ## En colectivo
 Según medios locales, la línea 511, ramal CH, llega a Chapadmalal desde Mar del Plata. Los horarios cambian según la temporada, así que confirmalos antes de viajar.
 ## Dónde es la clase
-Las clases son en la playa de Chapadmalal, al pie del acantilado (Av. Presidente Illia, B7614 General Pueyrredón). Te cambiás, caminás un poco y ya estás en el agua. El punto exacto te lo pasamos por WhatsApp.
+Las clases son en la playa de Chapadmalal, al pie del acantilado (Av. Presidente Illia, B7614 General Pueyrredón). Te cambiás, caminás un poco y ya estás en el agua. La escuela está a unos 90 metros de El Calamar Loco.
 ## Chapadmalal, en corto
 - Es parte del partido de General Pueyrredón, el mismo de Mar del Plata.
 - El partido termina en el arroyo Las Brusquitas, en el km 29 desde la rotonda del Faro. Después empieza Miramar.
-- Playa Chapadmalal está más o menos en las coordenadas -38,17 y -57,65.
-Pedir ubicación por WhatsApp →Ver Chapadmalal en el mapa →
+- La escuela está en las coordenadas -38,176718 y -57,645145.
+Cómo llegar en Google Maps →Preguntanos por WhatsApp →
 ## Fuentes
 - Turismo Mar del Plata, paseo Zona Sur (PDF)
 - Wikipedia, Chapadmalal
 - OpenStreetMap, Playa Chapadmalal
 - El Marplatense, línea 511 (2019)
-Consultadas el 12 de diciembre de 2026.
+Consultadas el 13 de diciembre de 2026.
 04 El agua
 ## La temperatura, mes a mes.
 Temperatura media del agua en Mar del Plata. En la clase el traje de neoprene va incluido.
@@ -388,8 +388,8 @@ Unos 20 a 30 minutos en auto. Son unos 20 a 25 km por la Ruta Provincial 11, la 
 **¿Hay colectivo a Chapadmalal?**
 Según medios locales, la línea 511 con el ramal CH llega a Chapadmalal. Confirmá recorrido y horarios antes de viajar.
 
-**¿Me pasan la ubicación exacta?**
-Sí. Escribinos por WhatsApp y te mandamos el punto exacto de la clase.
+**¿Dónde está exactamente la escuela?**
+En la playa de Chapadmalal, a unos 90 metros de El Calamar Loco. Buscá SendaWa Surf Club en Google Maps: coordenadas -38.176718, -57.645145.
 
 **¿Qué llevo?**
 Malla, toalla, protector solar y agua para tomar. La tabla y el traje de neoprene te los damos nosotros.
@@ -409,7 +409,7 @@ URL: https://www.sendawasurfclub.com/guias/temperatura-del-agua-mar-del-plata
 
 Guía · Mar y clima
 # Temperatura del agua en Mar del Plata, mes a mes.
-Por el equipo de SendaWa Surf Club · Actualizado el 12 de diciembre de 2026
+Por el equipo de SendaWa Surf Club · Actualizado el 13 de diciembre de 2026
 El agua va de unos 10 °C en agosto a unos 21 °C en febrero. Con eso elegís la época y el traje para surfear.
 Respuestas rápidas
 **¿Cuándo está más caliente el agua?** En febrero: unos 21 °C de media. Enero y marzo, cerca de 20 °C.
@@ -449,7 +449,7 @@ Cómo es tu primera clase →
 - Climates to Travel, Mar del Plata (1991-2020)
 - La Capital, «Mar del Plata, 12 meses para la práctica de surf» (2022)
 - La Capital, servicio de guardavidas 2025/26
-Consultadas el 12 de diciembre de 2026.
+Consultadas el 13 de diciembre de 2026.
 02 Preguntas
 ## Preguntas frecuentes.
 ¿Otra duda? Escribinos y te contestamos.
@@ -485,7 +485,7 @@ URL: https://www.sendawasurfclub.com/guias/surf-en-invierno-mar-del-plata
 
 Guía · Invierno
 # Surf en invierno en Mar del Plata.
-Por el equipo de SendaWa Surf Club · Actualizado el 12 de diciembre de 2026
+Por el equipo de SendaWa Surf Club · Actualizado el 13 de diciembre de 2026
 Se puede, y muchos locales lo prefieren. El agua ronda los 10 a 11 °C en julio y agosto, así que todo pasa por el traje.
 Respuestas rápidas
 **¿Se puede surfear en invierno?** Sí. Con traje grueso se surfea todo el año. El agua ronda los 10 a 11 °C en julio y agosto.
@@ -518,7 +518,7 @@ Te conviene arrancar en verano, cuando el agua está unos 10 °C más caliente. 
 - Climates to Travel, Mar del Plata (1991-2020)
 - La Capital, «Mar del Plata, 12 meses para la práctica de surf» (2022)
 - La Capital, servicio de guardavidas 2025/26
-Consultadas el 12 de diciembre de 2026.
+Consultadas el 13 de diciembre de 2026.
 02 Preguntas
 ## Preguntas frecuentes.
 ¿Otra duda? Escribinos y te contestamos.
@@ -554,7 +554,7 @@ URL: https://www.sendawasurfclub.com/guias/seguridad-en-el-mar-surf
 
 Guía · Seguridad
 # Surf seguro desde la primera ola.
-Por el equipo de SendaWa Surf Club · Actualizado el 12 de diciembre de 2026
+Por el equipo de SendaWa Surf Club · Actualizado el 13 de diciembre de 2026
 Lo que pide el Municipio de General Pueyrredón, seis reglas simples y los teléfonos que conviene tener a mano.
 Respuestas rápidas
 **¿Qué pide el Municipio?** Respetar las banderas y entrar al mar siempre donde haya guardavidas.
@@ -590,7 +590,7 @@ Cómo es tu primera clase →
 - Municipio de General Pueyrredón, seguridad en playas
 - La Capital, servicio de guardavidas 2025/26
 - Canal 26, colores de las banderas (ene 2026)
-Consultadas el 12 de diciembre de 2026.
+Consultadas el 13 de diciembre de 2026.
 Las reglas sobre corrientes son consejos generales de seguridad en el agua. No reemplazan las indicaciones de los guardavidas.
 02 Preguntas
 ## Preguntas frecuentes.
@@ -653,7 +653,7 @@ URL: https://www.sendawasurfclub.com/guias/mejor-epoca-para-surfear-chapadmalal
 
 Guía · Cuándo ir
 # La mejor época para surfear en Chapadmalal.
-Por el equipo de SendaWa Surf Club · Actualizado el 12 de diciembre de 2026
+Por el equipo de SendaWa Surf Club · Actualizado el 13 de diciembre de 2026
 Para aprender, el verano: el agua ronda los 20 °C. Para olas, otoño e invierno. Acá tenés cada época con su agua y su traje.
 Respuestas rápidas
 **¿Cuándo conviene la primera clase?** En verano, de diciembre a marzo. El agua está entre 18 y 21 °C de media.
@@ -686,7 +686,7 @@ Cómo leer las olas y las mareas →
 - Climates to Travel, Mar del Plata (1991-2020)
 - La Capital, «Mar del Plata, 12 meses para la práctica de surf» (2022)
 - La Capital, servicio de guardavidas 2025/26
-Consultadas el 12 de diciembre de 2026.
+Consultadas el 13 de diciembre de 2026.
 02 Preguntas
 ## Preguntas frecuentes.
 ¿Otra duda? Escribinos y te contestamos.
@@ -722,7 +722,7 @@ URL: https://www.sendawasurfclub.com/guias/que-llevar-a-la-primera-clase-de-surf
 
 Guía · Primera clase
 # Qué llevar a tu primera clase de surf.
-Por el equipo de SendaWa Surf Club · Actualizado el 12 de diciembre de 2026
+Por el equipo de SendaWa Surf Club · Actualizado el 13 de diciembre de 2026
 Malla, toalla, protector y agua. La tabla y el traje te los damos nosotros. Acá va la lista completa y lo que conviene dejar en casa.
 Respuestas rápidas
 **¿Qué llevo?** Malla, toalla, protector solar y agua. Nada más.
@@ -752,7 +752,7 @@ Respuestas rápidas
 Cómo es tu primera clase, paso a paso →
 ## Fuentes
 - Municipio de General Pueyrredón, consejos
-Consultadas el 12 de diciembre de 2026.
+Consultadas el 13 de diciembre de 2026.
 Los consejos sobre comida, anteojos y objetos de valor son consejos generales, no una norma.
 02 Preguntas
 ## Preguntas frecuentes.
@@ -789,7 +789,7 @@ URL: https://www.sendawasurfclub.com/guias/surf-con-chicos-mar-del-plata
 
 Guía · Familias
 # Surf con chicos en Mar del Plata.
-Por el equipo de SendaWa Surf Club · Actualizado el 12 de diciembre de 2026
+Por el equipo de SendaWa Surf Club · Actualizado el 13 de diciembre de 2026
 Desde 5 años, con tabla y traje incluidos. Cómo es la clase para los chicos, qué llevar y cuándo conviene venir.
 Respuestas rápidas
 **¿Desde qué edad?** Desde 5 años.
@@ -821,7 +821,7 @@ La lista completa de qué llevar →
 - Seatemperature.info, Mar del Plata
 - La Capital, servicio de guardavidas 2025/26
 - Municipio de General Pueyrredón, consejos
-Consultadas el 12 de diciembre de 2026.
+Consultadas el 13 de diciembre de 2026.
 02 Preguntas
 ## Preguntas de padres.
 ¿Otra duda? Escribinos y te contestamos.
@@ -857,7 +857,7 @@ URL: https://www.sendawasurfclub.com/guias/olas-y-mareas-chapadmalal
 
 Guía · El mar
 # Olas y mareas en Chapadmalal.
-Por el equipo de SendaWa Surf Club · Actualizado el 12 de diciembre de 2026
+Por el equipo de SendaWa Surf Club · Actualizado el 13 de diciembre de 2026
 Qué ola tiene Chapadmalal, con qué viento y qué mar de fondo funciona mejor, y cómo leer un pronóstico en 5 datos.
 Respuestas rápidas
 **¿Cómo es la ola?** Spot expuesto y bastante constante, con olas a izquierda y derecha. Hay rocas.
@@ -886,7 +886,7 @@ Seguridad en el mar para surfear →
 ## Fuentes
 - Surf-forecast, guía del spot Chapadmalal
 - Servicio de Hidrografía Naval, tablas de marea
-Consultadas el 12 de diciembre de 2026.
+Consultadas el 13 de diciembre de 2026.
 Las explicaciones de altura, período y viento son conocimiento general de surf. El mar cambia: mirá el pronóstico el mismo día.
 02 Preguntas
 ## Preguntas frecuentes.

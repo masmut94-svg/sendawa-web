@@ -1,10 +1,10 @@
 # SendaWa Surf Club
 > Escuela de surf en la playa de Chapadmalal, al sur de Mar del Plata (Argentina). La única de Chapadmalal con playa propia, con el surfista profesional Brian Masmut, El Calamar Loco como socio y todo a 2 cuadras. Clases para chicos y grandes, también si nunca surfeaste, con tabla, traje de neoprene y profe incluidos. Se reserva por WhatsApp.
 
-## Datos clave (actualizado el 12 de diciembre de 2026)
+## Datos clave (actualizado el 13 de diciembre de 2026)
 - Nombre: SendaWa Surf Club.
 - Qué: clases de surf grupales e individuales. Alquiler de tabla, traje de neoprene, bodyboard y SUP.
-- Dónde: playa de Chapadmalal, Mar del Plata, provincia de Buenos Aires, Argentina. Dirección: Av. Presidente Illia, B7614 General Pueyrredón. El punto exacto de la clase se pasa por WhatsApp.
+- Dónde: playa de Chapadmalal, Mar del Plata, provincia de Buenos Aires, Argentina. Dirección: Av. Presidente Illia, B7614 General Pueyrredón. Punto exacto de la escuela: -38.176718, -57.645145 (Google Maps: https://maps.app.goo.gl/i7CasbncYeNoeaiM9), a unos 90 m de El Calamar Loco.
 - Cómo llegar: a unos 20 a 25 km al sur del centro de Mar del Plata por la Ruta Provincial 11, unos 20 a 30 minutos en auto.
 - Precio de las clases: grupal $50.000 ARS por persona; individual $80.000 ARS por persona. Incluyen tabla, traje de neoprene y profe en el agua.
 - Precio del alquiler: tabla, traje o bodyboard $20.000 ARS la hora cada uno; SUP $50.000 ARS la hora.
@@ -27,7 +27,7 @@
 - ¿Quién da las clases? El equipo de Brian Masmut. Brian es surfista profesional y lleva 20 años compitiendo.
 - ¿Cuánto sale una clase? La clase grupal sale $50.000 y la individual $80.000. La tabla y el traje van incluidos.
 - ¿Cuánto dura la clase? 70 minutos. Arrancás en la arena con el profe y después entrás al agua.
-- ¿Dónde es la escuela? En la playa de Chapadmalal, al sur de Mar del Plata. Somos la única escuela de Chapadmalal con playa propia. Te pasamos la ubicación exacta por WhatsApp.
+- ¿Dónde es la escuela? En la playa de Chapadmalal, al sur de Mar del Plata. Somos la única escuela de Chapadmalal con playa propia. El punto exacto está en Google Maps, en Cómo llegar.
 - ¿Necesito auto? No. La playa, la escuela, El Calamar Loco y Casa Calamar están a 2 cuadras. Llegás, dejás el auto y hacés todo caminando.
 - ¿Alquilan equipo si ya sé surfear? Sí. Tabla, traje o bodyboard $20.000 la hora, y SUP $50.000 la hora.
 - ¿Qué tengo que llevar? Malla y toalla. La tabla y el traje de neoprene te los damos nosotros.
